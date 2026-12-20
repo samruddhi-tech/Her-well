@@ -1,0 +1,331 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HerWell — Women&#39;s Health, Skincare &amp; Wellness Companion</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="56bd9650847be269===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C97B84',
+        'lavender-tint': '#F6D9FF',
+        'blush-tint': '#FFECED',
+        'sage-tint': '#D3F9EE',
+        'light-primary': '#543564',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6D4C7D',
+        'light-on-primary-container': '#EAC1FB',
+        'light-secondary': '#8E4A53',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDA7B0',
+        'light-on-secondary-container': '#793942',
+        'light-tertiary': '#254740',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3D5F57',
+        'light-on-tertiary-container': '#B2D7CD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F7',
+        'light-on-background': '#1B1C1B',
+        'light-surface': '#FCF9F7',
+        'light-surface-dim': '#DCD9D8',
+        'light-surface-bright': '#FCF9F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F1',
+        'light-surface-container': '#F0EDEB',
+        'light-surface-container-high': '#EAE8E6',
+        'light-surface-container-highest': '#E5E2E0',
+        'light-on-surface': '#1B1C1B',
+        'light-surface-variant': '#EBDFEA',
+        'light-on-surface-variant': '#4C444D',
+        'light-outline': '#7D747E',
+        'light-outline-variant': '#CEC3CE',
+        'light-inverse-surface': '#30302F',
+        'light-inverse-on-surface': '#F3F0EE',
+        'light-inverse-primary': '#E0B8F1',
+        'dark-primary': '#E0B8F1',
+        'dark-on-primary': '#422452',
+        'dark-primary-container': '#6D4C7D',
+        'dark-on-primary-container': '#EAC1FB',
+        'dark-secondary': '#FFB2BA',
+        'dark-on-secondary': '#551D27',
+        'dark-secondary-container': '#74353E',
+        'dark-on-secondary-container': '#F6A1AA',
+        'dark-tertiary': '#A9CEC4',
+        'dark-on-tertiary': '#13362F',
+        'dark-tertiary-container': '#3D5F57',
+        'dark-on-tertiary-container': '#B2D7CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131313',
+        'dark-on-background': '#E5E2E0',
+        'dark-surface': '#131313',
+        'dark-surface-dim': '#131313',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1B',
+        'dark-surface-container': '#20201F',
+        'dark-surface-container-high': '#2A2A29',
+        'dark-surface-container-highest': '#353534',
+        'dark-on-surface': '#E5E2E0',
+        'dark-surface-variant': '#4C444D',
+        'dark-on-surface-variant': '#CEC3CE',
+        'dark-outline': '#978E98',
+        'dark-outline-variant': '#4C444D',
+        'dark-inverse-surface': '#E5E2E0',
+        'dark-inverse-on-surface': '#30302F',
+        'dark-inverse-primary': '#735283',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col">
+    <!-- Top Site Navigation -->
+    <header class="w-full border-b border-light-outline-variant bg-light-surface">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-md">
+        <a href="#" class="flex items-center gap-gutter-sm">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">spa</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">HerWell</span>
+        </a>
+
+        <nav class="hidden md:flex items-center gap-gutter-lg" aria-label="Primary">
+          <a href="#features" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="body-md">Features</a>
+          <a href="#privacy" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="body-md">Privacy &amp; Ethics</a>
+          <a href="#science" class="font-body text-body-md text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="body-md">Data Science</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+          <a href="../auth/SignUpLogin.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-3 sm:px-gutter-md py-2 sm:py-2.5 rounded-full bg-light-surface-variant text-light-on-surface hover:bg-light-surface-container-high transition-colors duration-state-change shrink-0">
+            <span class="font-body text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Sign in</span>
+          </a>
+          <a href="../auth/SignUpLogin.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-3.5 sm:px-gutter-lg py-2 sm:py-2.5 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change shrink-0">
+            <span class="font-body text-label-lg whitespace-nowrap" data-design-text-token="label-lg">Get Started</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- Hero Section -->
+      <section class="max-w-6xl mx-auto px-gutter-lg py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+          <div class="inline-flex w-fit items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-variant text-light-on-surface">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">verified_user</span>
+            <span class="font-body text-label-sm" data-design-text-token="label-sm">Private, non-medical self-care companion</span>
+          </div>
+
+          <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-surface text-balance" data-design-text-token="display-lg">
+            Understand your cycle, skin, and daily rhythm in one calm space.
+          </h1>
+
+          <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+            HerWell brings menstrual tracking, skincare routine management, hormonal awareness journaling, and daily wellness habits together—built with transparent data science and strict privacy controls.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="../auth/SignUpLogin.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container transition-colors duration-state-change">
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Create Free Account</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+            <a href="../dashboard/MainDashboard.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-lg py-3 rounded-full bg-light-surface-container-low border border-light-outline-variant text-light-on-surface hover:bg-light-surface-variant transition-colors duration-state-change">
+              <span class="font-body text-label-lg" data-design-text-token="label-lg">Preview Dashboard</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- Hero Preview Summary Card -->
+        <div class="lg:col-span-5">
+          <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-xl p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">Today&#39;s Snapshot</span>
+              <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">Day 14</span>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-md">
+              <div class="bg-lavender-tint rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-lg text-light-primary" aria-hidden="true">calendar_month</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Cycle Estimate</span>
+                <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">6 days away</span>
+              </div>
+              <div class="bg-blush-tint rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="material-symbols-outlined text-title-lg text-light-secondary" aria-hidden="true">face_retouching_natural</span>
+                <span class="font-body text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">AM Skincare</span>
+                <span class="font-body text-title-md text-light-on-surface" data-design-text-token="title-md">3 / 3 steps</span>
+              </div>
+            </div>
+
+            <div class="bg-sage-tint rounded-lg p-gutter-md flex items-center justify-between">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-lg text-light-tertiary" aria-hidden="true">water_drop</span>
+                <div class="flex flex-col">
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Hydration &amp; Sleep</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">1,750 ml water • 7.5 hrs sleep</span>
+                </div>
+              </div>
+              <span class="font-mono text-mono-md text-light-tertiary tabular-nums" data-design-text-token="mono-md">88%</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Features -->
+      <section id="features" class="max-w-6xl mx-auto px-gutter-lg py-section border-t border-light-outline-variant">
+        <div class="flex flex-col gap-gutter-sm mb-gutter-xl max-w-2xl">
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            Four integrated wellness modules
+          </h2>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Log what matters to you—skip what you do not need. Every tracker feeds into your private personal insights.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-lavender-tint text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">event_note</span>
+            </span>
+            <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Menstrual Tracker</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Record start/end dates, flow, mood, and symptoms. Future cycle dates are clearly labeled as estimates.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-blush-tint text-light-secondary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true" data-original-icon="skincare">circle</span>
+            </span>
+            <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Skincare Assistant</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Build AM/PM routines, track daily consistency, keep a skin journal, and learn about common ingredients.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-light-surface-variant text-light-primary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu_book</span>
+            </span>
+            <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Hormonal Journal</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Optional PCOS and hormonal awareness notes with educational guides—never automated medical diagnoses.
+            </p>
+          </article>
+
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="w-10 h-10 rounded-full bg-sage-tint text-light-tertiary flex items-center justify-center">
+              <span class="material-symbols-outlined text-title-lg" aria-hidden="true">self_improvement</span>
+            </span>
+            <h3 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Daily Wellness</h3>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Track hydration, sleep duration, movement, stress, and personal habits with weekly progress charts.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Privacy & Data Science Trust Strip -->
+      <section id="privacy" class="max-w-6xl mx-auto px-gutter-lg pb-section">
+        <div id="science" class="bg-light-surface-container-low border border-light-outline-variant rounded-xl p-gutter-xl grid grid-cols-1 md:grid-cols-2 gap-gutter-xl">
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Your data stays yours</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Protected by Supabase Row Level Security so only your authenticated account can read or delete your logs. Export your personal wellness report as CSV anytime.
+            </p>
+          </div>
+          <div class="flex flex-col gap-gutter-sm">
+            <h3 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Explainable, honest insights</h3>
+            <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Insights appear only when enough personal history exists and highlight observed patterns without claiming causation or offering medical advice.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="border-t border-light-outline-variant bg-light-surface-container-low">
+      <div class="max-w-6xl mx-auto px-gutter-lg py-gutter-lg flex flex-col sm:flex-row items-center justify-between gap-gutter-md">
+        <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          HerWell — Academic End-to-End Data Science &amp; Wellness Project. Educational use only; not medical advice.
+        </span>
+        <a href="../auth/SignUpLogin.html" class="font-body text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">Get Started</a>
+      </div>
+    </footer>
+  </div>
+
+
+</body></html>

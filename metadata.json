@@ -1,0 +1,6 @@
+{
+  "name": "HerWell",
+  "description": "Women's health, skincare, hormonal awareness journaling, and daily wellness companion.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

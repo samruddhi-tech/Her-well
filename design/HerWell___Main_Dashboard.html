@@ -1,0 +1,424 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Main Dashboard — HerWell</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="56bd9650847be269===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#C97B84',
+        'lavender-tint': '#F6D9FF',
+        'blush-tint': '#FFECED',
+        'sage-tint': '#D3F9EE',
+        'light-primary': '#543564',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#6D4C7D',
+        'light-on-primary-container': '#EAC1FB',
+        'light-secondary': '#8E4A53',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FDA7B0',
+        'light-on-secondary-container': '#793942',
+        'light-tertiary': '#254740',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#3D5F57',
+        'light-on-tertiary-container': '#B2D7CD',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F7',
+        'light-on-background': '#1B1C1B',
+        'light-surface': '#FCF9F7',
+        'light-surface-dim': '#DCD9D8',
+        'light-surface-bright': '#FCF9F7',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3F1',
+        'light-surface-container': '#F0EDEB',
+        'light-surface-container-high': '#EAE8E6',
+        'light-surface-container-highest': '#E5E2E0',
+        'light-on-surface': '#1B1C1B',
+        'light-surface-variant': '#EBDFEA',
+        'light-on-surface-variant': '#4C444D',
+        'light-outline': '#7D747E',
+        'light-outline-variant': '#CEC3CE',
+        'light-inverse-surface': '#30302F',
+        'light-inverse-on-surface': '#F3F0EE',
+        'light-inverse-primary': '#E0B8F1',
+        'dark-primary': '#E0B8F1',
+        'dark-on-primary': '#422452',
+        'dark-primary-container': '#6D4C7D',
+        'dark-on-primary-container': '#EAC1FB',
+        'dark-secondary': '#FFB2BA',
+        'dark-on-secondary': '#551D27',
+        'dark-secondary-container': '#74353E',
+        'dark-on-secondary-container': '#F6A1AA',
+        'dark-tertiary': '#A9CEC4',
+        'dark-on-tertiary': '#13362F',
+        'dark-tertiary-container': '#3D5F57',
+        'dark-on-tertiary-container': '#B2D7CD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131313',
+        'dark-on-background': '#E5E2E0',
+        'dark-surface': '#131313',
+        'dark-surface-dim': '#131313',
+        'dark-surface-bright': '#393938',
+        'dark-surface-container-lowest': '#0E0E0D',
+        'dark-surface-container-low': '#1B1C1B',
+        'dark-surface-container': '#20201F',
+        'dark-surface-container-high': '#2A2A29',
+        'dark-surface-container-highest': '#353534',
+        'dark-on-surface': '#E5E2E0',
+        'dark-surface-variant': '#4C444D',
+        'dark-on-surface-variant': '#CEC3CE',
+        'dark-outline': '#978E98',
+        'dark-outline-variant': '#4C444D',
+        'dark-inverse-surface': '#E5E2E0',
+        'dark-inverse-on-surface': '#30302F',
+        'dark-inverse-primary': '#735283',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '12px',
+        'lg': '20px',
+        'xl': '28px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '56px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Sidebar -->
+    <aside class="hidden lg:flex lg:w-64 lg:flex-col min-h-screen bg-light-surface-container-low border-r border-light-outline-variant p-gutter-lg justify-between shrink-0">
+      <div class="flex flex-col gap-gutter-lg">
+        <a href="../landing/LandingPage.html" class="flex items-center gap-gutter-sm px-gutter-sm">
+          <span class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">spa</span>
+          </span>
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">HerWell</span>
+        </a>
+
+        <nav class="flex flex-col gap-gutter-xs" aria-label="Main Navigation">
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span data-design-text-token="label-lg">Dashboard</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-variant hover:text-light-on-surface font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">calendar_month</span>
+            <span data-design-text-token="body-md">Menstrual Tracker</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-variant hover:text-light-on-surface font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">face_retouching_natural</span>
+            <span data-design-text-token="body-md">Skincare Assistant</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-variant hover:text-light-on-surface font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">edit_note</span>
+            <span data-design-text-token="body-md">Hormonal Journal</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-variant hover:text-light-on-surface font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">water_drop</span>
+            <span data-design-text-token="body-md">Daily Wellness</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-variant hover:text-light-on-surface font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">insights</span>
+            <span data-design-text-token="body-md">Insights &amp; Reports</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-variant hover:text-light-on-surface font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="body-md">Resources</span>
+          </a>
+          <a href="#" class="flex items-center gap-gutter-sm px-gutter-md py-2.5 rounded-full text-light-on-surface-variant hover:bg-light-surface-variant hover:text-light-on-surface font-body text-body-md">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span data-design-text-token="body-md">Settings &amp; Privacy</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-md flex flex-col gap-gutter-xs">
+        <span class="font-body text-label-sm text-light-primary" data-design-text-token="label-sm">Non-medical companion</span>
+        <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+          Consult a qualified healthcare professional for medical advice or diagnosis.
+        </p>
+      </div>
+    </aside>
+
+    <!-- Mobile Header -->
+    <header class="lg:hidden flex items-center justify-between px-gutter-lg py-gutter-md bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+          <span class="material-symbols-outlined text-body-lg" aria-hidden="true">spa</span>
+        </span>
+        <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">HerWell</span>
+      </div>
+      <button type="button" onclick="toggleMobileMenu()" aria-label="Open navigation menu" class="w-10 h-10 rounded-full bg-light-surface-container-lowest border border-light-outline-variant flex items-center justify-center text-light-on-surface">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </header>
+
+    <!-- Main Content Area -->
+    <main class="flex-1 p-gutter-lg lg:p-gutter-xl max-w-6xl w-full mx-auto flex flex-col gap-gutter-lg">
+      <!-- Welcome Header -->
+      <header class="flex flex-col sm:flex-row sm:items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-mono text-mono-md text-light-on-surface-variant tabular-nums" data-design-text-token="mono-md">Sunday, Dec 20, 2026</span>
+          <h1 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Good morning, Maya</h1>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-light-surface-variant text-light-on-surface font-body text-label-sm">
+            <span class="material-symbols-outlined text-body-md text-light-primary" aria-hidden="true">science</span>
+            <span data-design-text-token="label-sm">Demo Preview Data</span>
+          </span>
+        </div>
+      </header>
+
+      <!-- Top Summary Metrics Grid -->
+      <section class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg items-stretch">
+        <!-- Menstrual Summary Card -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full bg-lavender-tint border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-label-sm text-light-primary" data-design-text-token="label-sm">Cycle Summary</span>
+              <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Day 14</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Est. 6 days until period</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">
+              Future dates are estimates based on your 28-day average.
+            </p>
+          </div>
+          <footer>
+            <button type="button" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-light-primary text-light-on-primary font-body text-label-lg">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">add</span>
+              <span data-design-text-token="label-lg">Log Symptoms</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Water Intake Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-label-sm text-light-tertiary" data-design-text-token="label-sm">Daily Hydration</span>
+              <span id="water-pct" class="font-mono text-mono-md text-light-tertiary tabular-nums" data-design-text-token="mono-md">75%</span>
+            </div>
+            <div class="flex items-baseline gap-gutter-xs">
+              <span id="water-val" class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">1,500 ml</span>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">/ 2,000 ml goal</span>
+            </div>
+            <div class="w-full h-2.5 rounded-full bg-light-surface-container-high overflow-hidden">
+              <div id="water-bar" class="h-full w-3/4 bg-light-tertiary rounded-full"></div>
+            </div>
+          </div>
+          <footer>
+            <button type="button" onclick="addWater()" class="inline-flex items-center gap-gutter-xs px-gutter-md py-2 rounded-full bg-sage-tint text-light-tertiary font-body text-label-lg hover:bg-light-surface-container-high transition-colors duration-state-change">
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">water_drop</span>
+              <span data-design-text-token="label-lg">+ 250 ml</span>
+            </button>
+          </footer>
+        </article>
+
+        <!-- Sleep & Wellness Card -->
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-center justify-between">
+              <span class="font-body text-label-sm text-light-secondary" data-design-text-token="label-sm">Sleep &amp; Mood</span>
+              <span class="material-symbols-outlined text-title-md text-light-secondary" aria-hidden="true">bedtime</span>
+            </div>
+            <h2 class="font-headline text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">7.5 hrs sleep</h2>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-balance" data-design-text-token="body-sm">
+              Mood logged: Calm • Stress level: Low (2/5)
+            </p>
+          </div>
+          <footer>
+            <span class="inline-flex items-center gap-gutter-xs px-gutter-md py-1.5 rounded-full bg-blush-tint text-light-secondary font-body text-label-sm" data-design-text-token="label-sm">
+              30 min walk completed
+            </span>
+          </footer>
+        </article>
+      </section>
+
+      <!-- Middle Row: Skincare Routine & Weekly Wellness Chart -->
+      <section class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-stretch">
+        <!-- Today's Skincare Routine -->
+        <article class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between">
+            <div class="flex flex-col">
+              <h2 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Today&#39;s Skincare</h2>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Morning Routine</span>
+            </div>
+            <span id="routine-count" class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">2 / 3</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <label class="flex items-center justify-between p-gutter-md rounded-md bg-light-surface-container-low cursor-pointer">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" checked onchange="updateRoutineCount()" class="routine-check rounded border-light-outline-variant text-light-primary focus:ring-light-primary w-5 h-5">
+                <div class="flex flex-col">
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Gentle Hydrating Cleanser</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Step 1 • Cleanser</span>
+                </div>
+              </div>
+            </label>
+
+            <label class="flex items-center justify-between p-gutter-md rounded-md bg-light-surface-container-low cursor-pointer">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" checked onchange="updateRoutineCount()" class="routine-check rounded border-light-outline-variant text-light-primary focus:ring-light-primary w-5 h-5">
+                <div class="flex flex-col">
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Barrier Repair Moisturizer</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Step 2 • Moisturizer</span>
+                </div>
+              </div>
+            </label>
+
+            <label class="flex items-center justify-between p-gutter-md rounded-md bg-light-surface-container-low cursor-pointer">
+              <div class="flex items-center gap-gutter-sm">
+                <input type="checkbox" onchange="updateRoutineCount()" class="routine-check rounded border-light-outline-variant text-light-primary focus:ring-light-primary w-5 h-5">
+                <div class="flex flex-col">
+                  <span class="font-body text-label-lg text-light-on-surface" data-design-text-token="label-lg">Broad-Spectrum SPF 50</span>
+                  <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Step 3 • Sunscreen</span>
+                </div>
+              </div>
+            </label>
+          </div>
+        </article>
+
+        <!-- Weekly Wellness Overview + Personal Insight -->
+        <article class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-gutter-lg flex flex-col justify-between gap-gutter-lg">
+          <header class="flex items-center justify-between">
+            <div class="flex flex-col">
+              <h2 class="font-body text-title-lg text-light-on-surface" data-design-text-token="title-lg">Weekly Sleep &amp; Hydration</h2>
+              <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Last 7 days recorded entries</span>
+            </div>
+            <a href="#" class="font-body text-label-lg text-light-primary hover:underline" data-design-text-token="label-lg">View Reports</a>
+          </header>
+
+          <!-- Clean Bar Visualization -->
+          <div class="grid grid-cols-7 gap-gutter-sm items-end h-36 pt-gutter-md">
+            <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+              <div class="w-full max-w-[32px] h-20 bg-light-surface-variant rounded-sm"></div>
+              <span class="font-mono text-body-sm text-light-on-surface-variant">M</span>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+              <div class="w-full max-w-[32px] h-24 bg-light-primary rounded-sm"></div>
+              <span class="font-mono text-body-sm text-light-on-surface-variant">T</span>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+              <div class="w-full max-w-[32px] h-16 bg-light-surface-variant rounded-sm"></div>
+              <span class="font-mono text-body-sm text-light-on-surface-variant">W</span>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+              <div class="w-full max-w-[32px] h-28 bg-light-primary rounded-sm"></div>
+              <span class="font-mono text-body-sm text-light-on-surface-variant">T</span>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+              <div class="w-full max-w-[32px] h-24 bg-light-primary rounded-sm"></div>
+              <span class="font-mono text-body-sm text-light-on-surface-variant">F</span>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+              <div class="w-full max-w-[32px] h-20 bg-light-surface-variant rounded-sm"></div>
+              <span class="font-mono text-body-sm text-light-on-surface-variant">S</span>
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs h-full justify-end">
+              <div class="w-full max-w-[32px] h-24 bg-light-tertiary rounded-sm"></div>
+              <span class="font-mono text-body-sm text-light-on-surface-variant">S</span>
+            </div>
+          </div>
+
+          <!-- Personal Observation Callout -->
+          <div class="bg-light-surface-container-low border border-light-outline-variant rounded-md p-gutter-md flex items-start gap-gutter-sm">
+            <span class="material-symbols-outlined text-title-md text-light-primary mt-0.5" aria-hidden="true">lightbulb</span>
+            <p class="font-body text-body-sm text-light-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              <strong class="text-light-on-surface">Personal observation:</strong> Your recorded sleep duration was higher on days when you also reported better mood. This is an observation from your entries, not proof of a causal relationship.
+            </p>
+          </div>
+        </article>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    let waterMl = 1500;
+    function addWater() {
+      waterMl = Math.min(2500, waterMl + 250);
+      const pct = Math.min(100, Math.round((waterMl / 2000) * 100));
+      document.getElementById('water-val').textContent = waterMl.toLocaleString() + ' ml';
+      document.getElementById('water-pct').textContent = pct + '%';
+      document.getElementById('water-bar').style.width = pct + '%';
+    }
+    function updateRoutineCount() {
+      const checks = document.querySelectorAll('.routine-check');
+      const done = Array.from(checks).filter((c) => c.checked).length;
+      document.getElementById('routine-count').textContent = done + ' / ' + checks.length;
+    }
+    function toggleMobileMenu() {
+      // Mobile drawer hook for responsive navigation
+    }
+  </script>
+
+
+</body></html>

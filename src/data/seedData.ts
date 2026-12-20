@@ -1,0 +1,445 @@
+import type { AppState, IngredientInfo, ResourceGuide } from '../types';
+
+export const TODAY_ISO = '2026-12-20';
+
+export const SYMPTOM_OPTIONS = [
+  'Cramps',
+  'Headaches',
+  'Bloating',
+  'Fatigue',
+  'Acne',
+  'Mood changes',
+];
+
+export const MOOD_OPTIONS = [
+  'Happy',
+  'Calm',
+  'Low energy',
+  'Stressed',
+  'High energy',
+];
+
+export const HORMONAL_SYMPTOM_OPTIONS = [
+  'Fatigue',
+  'Acne',
+  'Mood changes',
+  'Sleep disruption',
+  'Cravings',
+  'Brain fog',
+];
+
+export const SKIN_TYPE_OPTIONS = [
+  'Oily',
+  'Dry',
+  'Combination',
+  'Normal',
+  'Sensitive',
+  'Unsure',
+] as const;
+
+export const SKIN_CONCERN_OPTIONS = [
+  'Acne',
+  'Dryness',
+  'Pigmentation',
+  'Sensitivity',
+  'Uneven tone',
+];
+
+export const WELLNESS_GOAL_OPTIONS = [
+  'Consistent skincare',
+  '2L daily hydration',
+  '7–8h sleep',
+  'Stress check-ins',
+];
+
+export const SKIN_CONDITION_OPTIONS = [
+  'Balanced & calm',
+  'Mild breakouts',
+  'Dry or flaky',
+  'Sensitive / irritated',
+  'Oily T-zone',
+];
+
+export const INGREDIENT_GLOSSARY: IngredientInfo[] = [
+  {
+    id: 'niacinamide',
+    name: 'Niacinamide (Vitamin B3)',
+    subtitle: 'Water-soluble barrier vitamin',
+    category: 'Barrier',
+    purpose: 'Supports skin barrier function and helps balance surface oiliness.',
+    consideration: 'High concentrations (10%+) may cause mild flushing in sensitive skin.',
+    bestPairedWith: 'Ceramides, Hyaluronic Acid, Sunscreen',
+  },
+  {
+    id: 'hyaluronic-acid',
+    name: 'Hyaluronic Acid',
+    subtitle: 'Multi-weight humectant',
+    category: 'Hydration',
+    purpose: 'Humectant that draws moisture into the upper skin layers for a supple feel.',
+    consideration: 'Apply on damp skin and seal with moisturizer in dry climates.',
+    bestPairedWith: 'Glycerin, Ceramide Barrier Lotion',
+  },
+  {
+    id: 'ceramides',
+    name: 'Ceramides (NP, AP, EOP)',
+    subtitle: 'Skin-identical lipids',
+    category: 'Barrier',
+    purpose: 'Reinforces the natural moisture barrier and reduces transepidermal water loss.',
+    consideration: 'Well-tolerated by most skin types, including reactive or compromised skin.',
+    bestPairedWith: 'Fatty acids, Cholesterol, Gentle Cleansers',
+  },
+  {
+    id: 'salicylic-acid',
+    name: 'Salicylic Acid (BHA)',
+    subtitle: 'Oil-soluble exfoliant',
+    category: 'Exfoliant',
+    purpose: 'Gently clears congestion inside pores and softens uneven surface texture.',
+    consideration: 'Start 1–2 nights weekly to avoid dryness; follow with daily SPF.',
+    bestPairedWith: 'Niacinamide, Soothing Night Cream',
+  },
+  {
+    id: 'zinc-oxide',
+    name: 'Zinc Oxide (Mineral UV Filter)',
+    subtitle: 'Broad-spectrum photoprotection',
+    category: 'Sun Protection',
+    purpose: 'Protects against UVA and UVB rays while offering calming surface properties.',
+    consideration: 'May leave a slight cast on deeper skin tones unless formulated with iron oxides.',
+    bestPairedWith: 'Daily AM moisturizer, Antioxidants',
+  },
+  {
+    id: 'centella',
+    name: 'Centella Asiatica (Cica)',
+    subtitle: 'Botanical soothing extract',
+    category: 'Soothing',
+    purpose: 'Helps calm visible redness and supports comfort during sensitivity flares.',
+    consideration: 'Patch-test botanical blends if prone to plant-extract allergies.',
+    bestPairedWith: 'Panthenol, Ceramides, Gentle Cleanser',
+  },
+];
+
+export const RESOURCE_GUIDES: ResourceGuide[] = [
+  {
+    id: 'cycle-literacy',
+    category: 'Cycle Literacy',
+    title: 'Understanding natural cycle variation',
+    summary: 'Why a healthy cycle does not have to be exactly 28 days every single month.',
+    readTime: '4 min read',
+    keyPoints: [
+      'A typical adult menstrual cycle commonly ranges between 21 and 35 days.',
+      'Stress, travel, illness, and sleep changes can temporarily shift start dates by several days.',
+      'Future calendar windows in HerWell are simple mathematical averages—not fertility or ovulation predictions.',
+    ],
+  },
+  {
+    id: 'skin-barrier',
+    category: 'Skin Health',
+    title: 'Keeping a calm, minimal skincare routine',
+    summary: 'How cleanser, moisturizer, and broad-spectrum SPF form the foundation of daily care.',
+    readTime: '3 min read',
+    keyPoints: [
+      'Consistent gentle habits often outperform multi-step routines with overlapping active ingredients.',
+      'Introduce one new treatment at a time and observe for 2–4 weeks in your Skin Journal.',
+      'Daily sunscreen helps protect against UV sensitivity and supports even skin tone over time.',
+    ],
+  },
+  {
+    id: 'pcos-basics',
+    category: 'Hormonal Awareness',
+    title: 'PCOS & hormonal health basics',
+    summary: 'What endocrine conditions involve and why apps are for timelines, never diagnosis.',
+    readTime: '5 min read',
+    keyPoints: [
+      'Polycystic Ovary Syndrome (PCOS) is evaluated by clinicians using clinical history, lab work, and imaging.',
+      'Tracking cycle length, acne shifts, fatigue, and sleep patterns helps build a clearer personal timeline.',
+      'If cycles regularly exceed 35 days or stop unexpectedly, consider discussing your notes with a clinician.',
+    ],
+  },
+  {
+    id: 'sleep-hydration',
+    category: 'Daily Habits',
+    title: 'Sleep, hydration, and everyday rhythm',
+    summary: 'Interpreting personal correlations honestly without mistaking coincidence for causation.',
+    readTime: '3 min read',
+    keyPoints: [
+      'Consistent 7–8 hour sleep windows often align with steadier energy and lower perceived stress.',
+      'Tracking habits alongside cycle days makes it easier to notice personal pacing needs.',
+      'Two habits trending together in your logs is an observation worth reflecting on, not medical proof.',
+    ],
+  },
+  {
+    id: 'visit-prep',
+    category: 'Care Prep',
+    title: 'Preparing notes for a healthcare visit',
+    summary: 'Simple ways to organize your exported CSV report before an appointment.',
+    readTime: '3 min read',
+    keyPoints: [
+      'Export the past 3–6 months of entries from Insights & Reports as a clean CSV summary.',
+      'Highlight recurring symptoms, sudden cycle length shifts, or questions about current routines.',
+      'Bring a list of supplements, skincare actives, or medications you are currently using.',
+    ],
+  },
+];
+
+export const INITIAL_DEMO_STATE: AppState = {
+  profile: {
+    name: 'Maya',
+    email: 'maya@example.edu',
+    isAuthenticated: true,
+    isDemoData: true,
+    onboardingCompleted: true,
+    skinType: 'Combination',
+    skinConcerns: ['Acne', 'Sensitivity'],
+    enableMenstrualTracker: true,
+    typicalCycleLength: 28,
+    ageRange: '18-24',
+    wellnessGoals: ['Consistent skincare', '2L daily hydration'],
+    reminders: {
+      skincare: true,
+      cycleEstimate: true,
+    },
+    theme: 'light',
+  },
+  cycles: [
+    {
+      id: 'cycle-dec-2026',
+      startDate: '2026-12-01',
+      endDate: '2026-12-05',
+      flow: 'Moderate',
+      symptoms: ['Cramps', 'Fatigue'],
+      moods: ['Low energy'],
+      notes: 'Mild cramps on days 1–2; warm tea and rest helped.',
+    },
+    {
+      id: 'cycle-nov-2026',
+      startDate: '2026-11-03',
+      endDate: '2026-11-07',
+      flow: 'Moderate',
+      symptoms: ['Fatigue', 'Mood changes'],
+      moods: ['Calm'],
+      notes: 'Steady 29-day cycle.',
+    },
+    {
+      id: 'cycle-oct-2026',
+      startDate: '2026-10-05',
+      endDate: '2026-10-09',
+      flow: 'Light',
+      symptoms: ['Cramps', 'Bloating'],
+      moods: ['Stressed'],
+      notes: 'Arrived during midterms; 27-day interval.',
+    },
+  ],
+  skincareSteps: [
+    {
+      id: 'am-1',
+      name: 'Gentle Hydrating Cleanser',
+      category: 'Cleanser',
+      period: 'AM',
+      completed: true,
+    },
+    {
+      id: 'am-2',
+      name: 'Ceramide Barrier Lotion',
+      category: 'Moisturizer',
+      period: 'AM',
+      completed: true,
+    },
+    {
+      id: 'am-3',
+      name: 'Mineral SPF 50 Fluid',
+      category: 'Sunscreen',
+      period: 'AM',
+      completed: false,
+    },
+    {
+      id: 'pm-1',
+      name: 'Gentle Hydrating Cleanser',
+      category: 'Cleanser',
+      period: 'PM',
+      completed: false,
+    },
+    {
+      id: 'pm-2',
+      name: 'Niacinamide 5% Serum',
+      category: 'Treatment',
+      period: 'PM',
+      completed: false,
+      optional: true,
+    },
+    {
+      id: 'pm-3',
+      name: 'Soothing Night Cream',
+      category: 'Moisturizer',
+      period: 'PM',
+      completed: false,
+    },
+  ],
+  skinJournal: [
+    {
+      id: 'sj-1',
+      date: '2026-12-18',
+      condition: 'Balanced & calm',
+      notes: 'Redness around cheeks settled after skipping exfoliants for 3 days.',
+    },
+    {
+      id: 'sj-2',
+      date: '2026-12-14',
+      condition: 'Mild breakouts',
+      notes: 'Two small blemishes on chin; kept routine to cleanser + moisturizer + SPF.',
+    },
+  ],
+  hormonalJournal: [
+    {
+      id: 'hj-1',
+      date: '2026-12-12',
+      irregularityNoted: false,
+      symptoms: ['Fatigue', 'Acne'],
+      notes: 'Lower afternoon energy during exam week; cycle arrived 2 days later than usual.',
+    },
+    {
+      id: 'hj-2',
+      date: '2026-11-19',
+      irregularityNoted: false,
+      symptoms: ['Mood changes'],
+      notes: 'Mild irritability noted; felt better after consistent 8-hour sleep.',
+    },
+  ],
+  wellnessHistory: [
+    {
+      date: '2026-12-14',
+      waterMl: 1600,
+      waterGoalMl: 2000,
+      sleepHours: 6.5,
+      sleepGoalHours: 8,
+      activityMinutes: 20,
+      stressLevel: 3,
+      mood: 'Tired',
+      notes: 'Late study session.',
+    },
+    {
+      date: '2026-12-15',
+      waterMl: 1950,
+      waterGoalMl: 2000,
+      sleepHours: 7.5,
+      sleepGoalHours: 8,
+      activityMinutes: 35,
+      stressLevel: 2,
+      mood: 'Calm',
+      notes: 'Afternoon walk helped clear head.',
+    },
+    {
+      date: '2026-12-16',
+      waterMl: 1500,
+      waterGoalMl: 2000,
+      sleepHours: 6.0,
+      sleepGoalHours: 8,
+      activityMinutes: 15,
+      stressLevel: 4,
+      mood: 'Stressed',
+      notes: 'Busy deadline day.',
+    },
+    {
+      date: '2026-12-17',
+      waterMl: 2100,
+      waterGoalMl: 2000,
+      sleepHours: 8.5,
+      sleepGoalHours: 8,
+      activityMinutes: 45,
+      stressLevel: 1,
+      mood: 'Happy',
+      notes: 'Great rest and hydration.',
+    },
+    {
+      date: '2026-12-18',
+      waterMl: 2000,
+      waterGoalMl: 2000,
+      sleepHours: 8.0,
+      sleepGoalHours: 8,
+      activityMinutes: 30,
+      stressLevel: 2,
+      mood: 'Calm',
+      notes: 'Evening stretching before bed.',
+    },
+    {
+      date: '2026-12-19',
+      waterMl: 1850,
+      waterGoalMl: 2000,
+      sleepHours: 7.5,
+      sleepGoalHours: 8,
+      activityMinutes: 40,
+      stressLevel: 2,
+      mood: 'Happy',
+      notes: 'Slow Saturday morning.',
+    },
+    {
+      date: TODAY_ISO,
+      waterMl: 1750,
+      waterGoalMl: 2000,
+      sleepHours: 7.5,
+      sleepGoalHours: 8,
+      activityMinutes: 30,
+      stressLevel: 2,
+      mood: 'Calm',
+      notes: '',
+    },
+  ],
+  habits: [
+    { id: 'h-1', label: 'Morning hydration before coffee', completed: true },
+    { id: 'h-2', label: '30-minute walk or stretch', completed: true },
+    { id: 'h-3', label: 'Screen-free wind-down (30 min before bed)', completed: false },
+  ],
+  monthlyRoutineDaysLogged: 24,
+  monthlyRoutineTotalDays: 28,
+};
+
+export function createBlankState(name: string, email: string): AppState {
+  return {
+    profile: {
+      name: name.trim() || 'Friend',
+      email: email.trim(),
+      isAuthenticated: true,
+      isDemoData: false,
+      onboardingCompleted: false,
+      skinType: 'Combination',
+      skinConcerns: [],
+      enableMenstrualTracker: true,
+      typicalCycleLength: 28,
+      ageRange: '',
+      wellnessGoals: [],
+      reminders: {
+        skincare: true,
+        cycleEstimate: false,
+      },
+      theme: 'light',
+    },
+    cycles: [],
+    skincareSteps: [
+      { id: 'am-1', name: 'Gentle Hydrating Cleanser', category: 'Cleanser', period: 'AM', completed: false },
+      { id: 'am-2', name: 'Daily Barrier Moisturizer', category: 'Moisturizer', period: 'AM', completed: false },
+      { id: 'am-3', name: 'Broad-Spectrum SPF 50', category: 'Sunscreen', period: 'AM', completed: false },
+      { id: 'pm-1', name: 'Gentle Hydrating Cleanser', category: 'Cleanser', period: 'PM', completed: false },
+      { id: 'pm-2', name: 'Soothing Night Cream', category: 'Moisturizer', period: 'PM', completed: false },
+    ],
+    skinJournal: [],
+    hormonalJournal: [],
+    wellnessHistory: [
+      {
+        date: TODAY_ISO,
+        waterMl: 0,
+        waterGoalMl: 2000,
+        sleepHours: 7.5,
+        sleepGoalHours: 8,
+        activityMinutes: 0,
+        stressLevel: 2,
+        mood: 'Calm',
+        notes: '',
+      },
+    ],
+    habits: [
+      { id: 'h-1', label: 'Morning hydration before coffee', completed: false },
+      { id: 'h-2', label: '30-minute walk or stretch', completed: false },
+      { id: 'h-3', label: 'Screen-free wind-down (30 min before bed)', completed: false },
+    ],
+    monthlyRoutineDaysLogged: 0,
+    monthlyRoutineTotalDays: 28,
+  };
+}

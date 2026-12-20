@@ -1,0 +1,178 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --hw-accent: #c97b84;
+  --hw-lavender-tint: #f6d9ff;
+  --hw-blush-tint: #ffeced;
+  --hw-sage-tint: #d3f9ee;
+
+  --hw-primary: #543564;
+  --hw-on-primary: #ffffff;
+  --hw-primary-container: #6d4c7d;
+  --hw-on-primary-container: #eac1fb;
+
+  --hw-secondary: #8e4a53;
+  --hw-on-secondary: #ffffff;
+  --hw-secondary-container: #fda7b0;
+  --hw-on-secondary-container: #793942;
+
+  --hw-tertiary: #254740;
+  --hw-on-tertiary: #ffffff;
+  --hw-tertiary-container: #3d5f57;
+  --hw-on-tertiary-container: #b2d7cd;
+
+  --hw-error: #ba1a1a;
+  --hw-on-error: #ffffff;
+  --hw-error-container: #ffdad6;
+  --hw-on-error-container: #93000a;
+
+  --hw-background: #fcf9f7;
+  --hw-on-background: #1b1c1b;
+  --hw-surface: #fcf9f7;
+  --hw-surface-dim: #dcd9d8;
+  --hw-surface-bright: #fcf9f7;
+  --hw-surface-container-lowest: #ffffff;
+  --hw-surface-container-low: #f6f3f1;
+  --hw-surface-container: #f0edeb;
+  --hw-surface-container-high: #eae8e6;
+  --hw-surface-container-highest: #e5e2e0;
+  --hw-on-surface: #1b1c1b;
+  --hw-surface-variant: #ebdfea;
+  --hw-on-surface-variant: #4c444d;
+  --hw-outline: #7d747e;
+  --hw-outline-variant: #cec3ce;
+}
+
+.dark {
+  --hw-accent: #e0919a;
+  --hw-lavender-tint: #3f284b;
+  --hw-blush-tint: #45262b;
+  --hw-sage-tint: #1d3c35;
+
+  --hw-primary: #e0b8f1;
+  --hw-on-primary: #422452;
+  --hw-primary-container: #6d4c7d;
+  --hw-on-primary-container: #eac1fb;
+
+  --hw-secondary: #ffb2ba;
+  --hw-on-secondary: #551d27;
+  --hw-secondary-container: #74353e;
+  --hw-on-secondary-container: #f6a1aa;
+
+  --hw-tertiary: #a9cec4;
+  --hw-on-tertiary: #13362f;
+  --hw-tertiary-container: #3d5f57;
+  --hw-on-tertiary-container: #b2d7cd;
+
+  --hw-error: #ffb4ab;
+  --hw-on-error: #690005;
+  --hw-error-container: #93000a;
+  --hw-on-error-container: #ffdad6;
+
+  --hw-background: #131313;
+  --hw-on-background: #e5e2e0;
+  --hw-surface: #131313;
+  --hw-surface-dim: #131313;
+  --hw-surface-bright: #393938;
+  --hw-surface-container-lowest: #0e0e0d;
+  --hw-surface-container-low: #1b1c1b;
+  --hw-surface-container: #20201f;
+  --hw-surface-container-high: #2a2a29;
+  --hw-surface-container-highest: #353534;
+  --hw-on-surface: #e5e2e0;
+  --hw-surface-variant: #342d35;
+  --hw-on-surface-variant: #cec3ce;
+  --hw-outline: #978e98;
+  --hw-outline-variant: #4c444d;
+}
+
+@theme inline {
+  --color-accent: var(--hw-accent);
+  --color-lavender-tint: var(--hw-lavender-tint);
+  --color-blush-tint: var(--hw-blush-tint);
+  --color-sage-tint: var(--hw-sage-tint);
+
+  --color-primary: var(--hw-primary);
+  --color-on-primary: var(--hw-on-primary);
+  --color-primary-container: var(--hw-primary-container);
+  --color-on-primary-container: var(--hw-on-primary-container);
+
+  --color-secondary: var(--hw-secondary);
+  --color-on-secondary: var(--hw-on-secondary);
+  --color-secondary-container: var(--hw-secondary-container);
+  --color-on-secondary-container: var(--hw-on-secondary-container);
+
+  --color-tertiary: var(--hw-tertiary);
+  --color-on-tertiary: var(--hw-on-tertiary);
+  --color-tertiary-container: var(--hw-tertiary-container);
+  --color-on-tertiary-container: var(--hw-on-tertiary-container);
+
+  --color-error: var(--hw-error);
+  --color-on-error: var(--hw-on-error);
+  --color-error-container: var(--hw-error-container);
+  --color-on-error-container: var(--hw-on-error-container);
+
+  --color-background: var(--hw-background);
+  --color-on-background: var(--hw-on-background);
+  --color-surface: var(--hw-surface);
+  --color-surface-dim: var(--hw-surface-dim);
+  --color-surface-bright: var(--hw-surface-bright);
+  --color-surface-container-lowest: var(--hw-surface-container-lowest);
+  --color-surface-container-low: var(--hw-surface-container-low);
+  --color-surface-container: var(--hw-surface-container);
+  --color-surface-container-high: var(--hw-surface-container-high);
+  --color-surface-container-highest: var(--hw-surface-container-highest);
+  --color-on-surface: var(--hw-on-surface);
+  --color-surface-variant: var(--hw-surface-variant);
+  --color-on-surface-variant: var(--hw-on-surface-variant);
+  --color-outline: var(--hw-outline);
+  --color-outline-variant: var(--hw-outline-variant);
+
+  --font-display: "Playfair", Georgia, serif;
+  --font-headline: "Playfair", Georgia, serif;
+  --font-title: "Poppins", system-ui, sans-serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-label: "Poppins", system-ui, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, monospace;
+}
+
+@layer base {
+  html {
+    font-family: "Poppins", system-ui, sans-serif;
+    background-color: var(--hw-surface);
+    color: var(--hw-on-surface);
+  }
+
+  body {
+    background-color: var(--hw-surface);
+    color: var(--hw-on-surface);
+    min-height: 100vh;
+  }
+
+  input[type="checkbox"] {
+    accent-color: var(--hw-primary);
+  }
+
+  input[type="range"] {
+    accent-color: var(--hw-secondary);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.hw-transition {
+  transition-property: color, background-color, border-color, transform, opacity;
+  transition-duration: 150ms;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hw-transition,
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

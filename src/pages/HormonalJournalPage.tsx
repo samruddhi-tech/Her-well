@@ -1,11 +1,11 @@
 import React, { useState } from 'react';
-import { ShieldAlert, Trash2 } from 'lucide-react';
+import { ArrowLeft, ShieldAlert, Trash2 } from 'lucide-react';
 import { AppShell } from '../components/AppShell';
 import { formatShortDate, useApp } from '../context/AppContext';
 import { HORMONAL_SYMPTOM_OPTIONS, TODAY_ISO } from '../data/seedData';
 
 export function HormonalJournalPage() {
-  const { state, addHormonalEntry, deleteHormonalEntry, navigate } = useApp();
+  const { state, navigate, addHormonalEntry, deleteHormonalEntry } = useApp();
 
   const [date, setDate] = useState(TODAY_ISO);
   const [irregularityNoted, setIrregularityNoted] = useState(false);
@@ -33,25 +33,25 @@ export function HormonalJournalPage() {
 
   return (
     <AppShell>
-      <div className="flex items-center justify-between">
+      {/* Header */}
+      <header className="flex items-center gap-3">
         <button
           type="button"
           onClick={() => navigate('landing')}
-          className="inline-flex items-center gap-1.5 text-[13px] font-medium text-on-surface-variant hover:text-on-surface hw-transition cursor-pointer"
+          aria-label="Return to Home"
+          title="Return to Home"
+          className="w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-variant hw-transition shrink-0 cursor-pointer"
         >
-          <span className="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
-          <span>Return to Home</span>
+          <ArrowLeft className="w-5 h-5" aria-hidden="true" />
         </button>
-      </div>
-
-      {/* Header */}
-      <header className="flex flex-col gap-1">
-        <h1 className="font-headline font-semibold text-[28px] leading-[36px] md:text-[34px] md:leading-[42px] text-on-surface">
-          Hormonal Health &amp; PCOS Awareness Journal
-        </h1>
-        <p className="text-[14px] leading-[22px] text-on-surface-variant">
-          Optional personal log for tracking cycle irregularities, energy, and observations over time.
-        </p>
+        <div className="flex flex-col gap-1">
+          <h1 className="font-headline font-semibold text-[28px] leading-[36px] md:text-[34px] md:leading-[42px] text-on-surface">
+            Hormonal Health &amp; PCOS Awareness Journal
+          </h1>
+          <p className="text-[14px] leading-[22px] text-on-surface-variant">
+            Optional personal log for tracking cycle irregularities, energy, and observations over time.
+          </p>
+        </div>
       </header>
 
       <div className="relative rounded-[24px] overflow-hidden border border-outline-variant h-[180px] shadow-xs">

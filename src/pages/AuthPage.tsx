@@ -113,7 +113,7 @@ export function AuthPage() {
                   type="text"
                   value={name}
                   onChange={(e) => setName(e.target.value)}
-                  placeholder="e.g., Maya"
+                  placeholder="e.g., Sam"
                   className="w-full rounded-[12px] border border-outline-variant bg-surface-container-lowest px-4 py-3 text-[14px] text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:outline-none focus:ring-2 focus:ring-surface-variant"
                 />
               </label>

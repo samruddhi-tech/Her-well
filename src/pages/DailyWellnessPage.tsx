@@ -1,18 +1,18 @@
 import React, { useState } from 'react';
-import { Plus, Trash2 } from 'lucide-react';
+import { ArrowLeft, Plus, Trash2 } from 'lucide-react';
 import { AppShell } from '../components/AppShell';
 import { useApp } from '../context/AppContext';
 
 export function DailyWellnessPage() {
   const {
     state,
+    navigate,
     todayWellness,
     adjustTodayWater,
     updateTodayWellness,
     toggleHabit,
     addHabit,
     deleteHabit,
-    navigate,
   } = useApp();
 
   const [sleepDraft, setSleepDraft] = useState(todayWellness.sleepHours);
@@ -47,26 +47,26 @@ export function DailyWellnessPage() {
 
   return (
     <AppShell>
-      <div className="flex items-center justify-between">
-        <button
-          type="button"
-          onClick={() => navigate('landing')}
-          className="inline-flex items-center gap-1.5 text-[13px] font-medium text-on-surface-variant hover:text-on-surface hw-transition cursor-pointer"
-        >
-          <span className="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
-          <span>Return to Home</span>
-        </button>
-      </div>
-
       {/* Header */}
       <header className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div className="flex flex-col gap-1">
-          <h1 className="font-headline font-semibold text-[28px] leading-[36px] md:text-[34px] md:leading-[42px] text-on-surface">
-            Daily Wellness Tracker
-          </h1>
-          <p className="text-[14px] leading-[22px] text-on-surface-variant">
-            Log hydration, sleep, movement, stress, and daily self-care habits.
-          </p>
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={() => navigate('landing')}
+            aria-label="Return to Home"
+            title="Return to Home"
+            className="w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-variant hw-transition shrink-0 cursor-pointer"
+          >
+            <ArrowLeft className="w-5 h-5" aria-hidden="true" />
+          </button>
+          <div className="flex flex-col gap-1">
+            <h1 className="font-headline font-semibold text-[28px] leading-[36px] md:text-[34px] md:leading-[42px] text-on-surface">
+              Daily Wellness Tracker
+            </h1>
+            <p className="text-[14px] leading-[22px] text-on-surface-variant">
+              Log hydration, sleep, movement, stress, and daily self-care habits.
+            </p>
+          </div>
         </div>
         <span className="font-mono text-[14px] font-medium text-on-surface-variant tabular-nums">
           Dec 20, 2026

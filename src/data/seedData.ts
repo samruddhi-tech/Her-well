@@ -182,8 +182,8 @@ export const RESOURCE_GUIDES: ResourceGuide[] = [
 
 export const INITIAL_DEMO_STATE: AppState = {
   profile: {
-    name: 'Maya',
-    email: 'maya@example.edu',
+    name: 'Sam',
+    email: 'sam@example.edu',
     isAuthenticated: true,
     isDemoData: true,
     onboardingCompleted: true,

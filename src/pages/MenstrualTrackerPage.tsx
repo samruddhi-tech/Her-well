@@ -1,5 +1,5 @@
 import React, { useMemo, useState } from 'react';
-import { ChevronLeft, ChevronRight, Clock, Trash2 } from 'lucide-react';
+import { ArrowLeft, ChevronLeft, ChevronRight, Clock, Trash2 } from 'lucide-react';
 import { AppShell } from '../components/AppShell';
 import { formatMonthDay, useApp } from '../context/AppContext';
 import { MOOD_OPTIONS, SYMPTOM_OPTIONS, TODAY_ISO } from '../data/seedData';
@@ -13,7 +13,7 @@ function toIsoDate(year: number, monthZeroIdx: number, day: number): string {
 }
 
 export function MenstrualTrackerPage() {
-  const { state, cycleMetrics, addCycleEntry, deleteCycleEntry, updateProfile, navigate } = useApp();
+  const { state, navigate, cycleMetrics, addCycleEntry, deleteCycleEntry, updateProfile } = useApp();
 
   const [viewYear, setViewYear] = useState(2026);
   const [viewMonth, setViewMonth] = useState(11); // December (0-indexed)
@@ -120,26 +120,26 @@ export function MenstrualTrackerPage() {
 
   return (
     <AppShell>
-      <div className="flex items-center justify-between">
-        <button
-          type="button"
-          onClick={() => navigate('landing')}
-          className="inline-flex items-center gap-1.5 text-[13px] font-medium text-on-surface-variant hover:text-on-surface hw-transition cursor-pointer"
-        >
-          <span className="material-symbols-outlined text-[16px]" aria-hidden="true">arrow_back</span>
-          <span>Return to Home</span>
-        </button>
-      </div>
-
       {/* Header */}
       <header className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
-        <div className="flex flex-col gap-1">
-          <h1 className="font-headline font-semibold text-[28px] leading-[36px] md:text-[34px] md:leading-[42px] text-on-surface">
-            Menstrual Health Tracker
-          </h1>
-          <p className="text-[14px] leading-[22px] text-on-surface-variant">
-            Log cycle dates, symptoms, and mood. Future cycle dates are estimates only—not fertility or ovulation predictions.
-          </p>
+        <div className="flex items-center gap-3">
+          <button
+            type="button"
+            onClick={() => navigate('landing')}
+            aria-label="Return to Home"
+            title="Return to Home"
+            className="w-10 h-10 rounded-full bg-surface-container-low border border-outline-variant flex items-center justify-center text-on-surface hover:bg-surface-variant hw-transition shrink-0 cursor-pointer"
+          >
+            <ArrowLeft className="w-5 h-5" aria-hidden="true" />
+          </button>
+          <div className="flex flex-col gap-1">
+            <h1 className="font-headline font-semibold text-[28px] leading-[36px] md:text-[34px] md:leading-[42px] text-on-surface">
+              Menstrual Health Tracker
+            </h1>
+            <p className="text-[14px] leading-[22px] text-on-surface-variant">
+              Log cycle dates, symptoms, and mood. Future cycle dates are estimates only—not fertility or ovulation predictions.
+            </p>
+          </div>
         </div>
         <span className="inline-flex w-fit items-center gap-1.5 px-4 py-1.5 rounded-full bg-lavender-tint text-primary text-[12px] font-semibold shrink-0 tabular-nums">
           <Clock className="w-4 h-4" aria-hidden="true" />

@@ -4,6 +4,7 @@ import {
   CalendarDays,
   Droplets,
   Flower2,
+  Home,
   LayoutDashboard,
   LogOut,
   Menu,

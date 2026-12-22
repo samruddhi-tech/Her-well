@@ -25,44 +25,54 @@ export function LandingPage() {
     title: string;
     description: string;
     icon: React.ComponentType<{ className?: string }>;
-    tintBg: string;
+    image: string;
+    overlayGradient: string;
+    badgeBg: string;
     iconColor: string;
   }> = [
     {
       id: 'menstrual',
       title: 'Menstrual Tracker',
       description:
-        'Record start/end dates, flow, mood, and symptoms. Future cycle dates are clearly labeled as estimates.',
+        'Record start/end dates, flow, mood, and symptoms. Future cycle dates are estimates only.',
       icon: CalendarDays,
-      tintBg: 'bg-lavender-tint',
-      iconColor: 'text-primary',
+      image: '/src/assets/images/model_2_menstrual_wellness_1797758890363.jpg',
+      overlayGradient: 'bg-gradient-to-t from-white/95 via-white/60 to-transparent',
+      badgeBg: 'bg-purple-100/90 backdrop-blur-md',
+      iconColor: 'text-purple-900',
     },
     {
       id: 'skincare',
       title: 'Skincare Assistant',
       description:
-        'Build AM/PM routines, track daily consistency, keep a skin journal, and learn about common ingredients.',
+        'Build AM/PM routines, track daily consistency, and keep a skin journal for your skin type.',
       icon: Smile,
-      tintBg: 'bg-blush-tint',
-      iconColor: 'text-secondary',
+      image: '/src/assets/images/model_1_skincare_routine_1797758890738.jpg',
+      overlayGradient: 'bg-gradient-to-t from-[#F4EBE1]/95 via-[#F4EBE1]/60 to-transparent',
+      badgeBg: 'bg-white/90 backdrop-blur-md',
+      iconColor: 'text-rose-900',
     },
     {
       id: 'hormonal',
       title: 'Hormonal Journal',
       description:
-        'Optional PCOS and hormonal awareness notes with educational guides—never automated medical diagnoses.',
+        'Optional personal log for tracking cycle irregularities, energy, and awareness notes over time.',
       icon: NotebookPen,
-      tintBg: 'bg-surface-variant',
-      iconColor: 'text-primary',
+      image: '/src/assets/images/model_3_hormonal_balance_1797758890490.jpg',
+      overlayGradient: 'bg-gradient-to-t from-[#FAF8F5]/95 via-[#FAF8F5]/60 to-transparent',
+      badgeBg: 'bg-white/90 backdrop-blur-md',
+      iconColor: 'text-fuchsia-900',
     },
     {
       id: 'wellness',
       title: 'Daily Wellness',
       description:
-        'Track hydration, sleep duration, movement, stress, and personal habits with weekly progress charts.',
+        'Log hydration, sleep duration, movement, stress level, and daily self-care habits.',
       icon: Leaf,
-      tintBg: 'bg-sage-tint',
-      iconColor: 'text-tertiary',
+      image: '/src/assets/images/model_4_daily_hydration_1797758890586.jpg',
+      overlayGradient: 'bg-gradient-to-t from-[#EBF3EE]/95 via-[#EBF3EE]/60 to-transparent',
+      badgeBg: 'bg-white/90 backdrop-blur-md',
+      iconColor: 'text-emerald-900',
     },
   ];
 
@@ -131,12 +141,7 @@ export function LandingPage() {
         {/* Hero Section */}
         <section className="max-w-6xl mx-auto px-6 py-12 lg:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           <div className="lg:col-span-7 flex flex-col gap-6">
-            <div className="inline-flex w-fit items-center gap-2 px-4 py-1.5 rounded-full bg-surface-variant text-on-surface">
-              <ShieldCheck className="w-4 h-4 text-primary shrink-0" aria-hidden="true" />
-              <span className="text-[12px] font-semibold tracking-[0.2px]">
-                Private, non-medical self-care companion
-              </span>
-            </div>
+
 
             <h1 className="font-headline font-semibold text-[32px] leading-[38px] md:text-[48px] md:leading-[56px] tracking-[-0.5px] text-on-surface text-balance">
               Understand your cycle, skin, and daily rhythm in one calm space.
@@ -202,6 +207,9 @@ export function LandingPage() {
         {/* Core Features */}
         <section id="features" className="max-w-6xl mx-auto px-6 py-12 border-t border-outline-variant">
           <div className="flex flex-col gap-2 mb-8 max-w-2xl">
+            <span className="text-[12px] font-semibold tracking-wider text-primary uppercase">
+              Your Daily Wellness Sanctuary
+            </span>
             <h2 className="font-headline font-semibold text-[26px] leading-[32px] md:text-[34px] md:leading-[42px] text-on-surface">
               Four integrated wellness modules
             </h2>
@@ -218,17 +226,33 @@ export function LandingPage() {
                   key={mod.id}
                   type="button"
                   onClick={() => navigate(mod.id)}
-                  className="h-full bg-surface-container-lowest border border-outline-variant rounded-[20px] p-6 flex flex-col gap-3 text-left hover:border-primary/60 hw-transition cursor-pointer"
+                  className="relative group rounded-2xl overflow-hidden border border-outline-variant h-[320px] flex flex-col justify-end p-6 text-left hover:-translate-y-1 hover:shadow-lg transition-all duration-300 cursor-pointer"
                 >
-                  <span className={`w-10 h-10 rounded-full ${mod.tintBg} ${mod.iconColor} flex items-center justify-center shrink-0`}>
-                    <Icon className="w-5 h-5" aria-hidden="true" />
-                  </span>
-                  <h3 className="text-[20px] leading-[28px] font-semibold text-on-surface">
-                    {mod.title}
-                  </h3>
-                  <p className="text-[12px] leading-[18px] text-on-surface-variant">
-                    {mod.description}
-                  </p>
+                  <img
+                    src={mod.image}
+                    alt={mod.title}
+                    className="absolute inset-0 w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                    referrerPolicy="no-referrer"
+                  />
+                  <div className={`absolute inset-0 ${mod.overlayGradient}`} />
+
+                  <div className="relative z-10 flex flex-col gap-3">
+                    <div className="flex items-center justify-between">
+                      <span className={`w-10 h-10 rounded-full ${mod.badgeBg} flex items-center justify-center shadow-xs`}>
+                        <Icon className={`w-5 h-5 ${mod.iconColor}`} aria-hidden="true" />
+                      </span>
+                      <span className="w-8 h-8 rounded-full bg-white/80 backdrop-blur-md text-neutral-900 flex items-center justify-center shadow-xs group-hover:translate-x-1 transition-transform">
+                        <ArrowRight className="w-4 h-4" aria-hidden="true" />
+                      </span>
+                    </div>
+
+                    <h3 className="text-neutral-900 font-headline text-[20px] font-semibold">
+                      {mod.title}
+                    </h3>
+                    <p className="text-neutral-800 text-[12px] leading-[18px]">
+                      {mod.description}
+                    </p>
+                  </div>
                 </button>
               );
             })}
